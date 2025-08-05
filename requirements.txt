@@ -1,0 +1,9 @@
+streamlit
+llama-index
+pinecone-client
+llama-index-vector-stores-pinecone
+llama-index-llms-huggingface
+llama-index-embeddings-huggingface
+pypdf
+torch
+transformers
